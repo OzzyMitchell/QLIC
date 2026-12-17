@@ -1,3 +1,0 @@
-"Category","Source","Reason"
-"qoi-pngimg","qoi/images/pngimg/floral_frame_PNG270.png","exceeds the 16000000 pixel corpus ceiling"
-"qoi-screenshot_web","qoi/images/screenshot_web/phoboslab.org.png","outside the shared WebP dimension limit"

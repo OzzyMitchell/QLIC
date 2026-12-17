@@ -1,0 +1,13 @@
+[package]
+name = "qlic-reference"
+version = "1.5.0"
+edition = "2024"
+publish = false
+license-file = "../LICENSE"
+
+[lib]
+path = "lib.rs"
+
+[dev-dependencies]
+qlic = { path = ".." }
+

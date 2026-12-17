@@ -1,0 +1,10 @@
+[package]
+name = "qlic"
+version = "1.5.0"
+edition = "2024"
+publish = false
+license-file = "LICENSE"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
