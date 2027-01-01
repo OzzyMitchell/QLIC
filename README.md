@@ -4,6 +4,8 @@ A lossless image codec written in Rust.
 
 Parts of QLIC are formally verified using Verus and Kani for buffer safety, arithmetic bounds and exact reconstruction. [Proof packet](https://github.com/OzzyMitchell/QLIC/releases/download/v1.5.0/QLIC-1.5-proof.zip)
 
+The bitstream and other machinery is subject to change at this time.
+
 ## Library
 
 Use `encode` and `decode` for RGBA8 images.
